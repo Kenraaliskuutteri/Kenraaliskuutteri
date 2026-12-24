@@ -5,7 +5,7 @@ Hobbyist systems developer from Finland. I build Linux distros, package managers
 ## Current Projects
 
 - **Lynceus** - Linux server monitoring platform: a C agent on the server, a FastAPI backend and a React/Tauri app for linux
-- **Secret project #1** - more info soon
+- **aftermath** - A terminal-based command profiler that shows what changed on disk, how much memory was used, and how long it took
 
 ## Languages & Tools
 
