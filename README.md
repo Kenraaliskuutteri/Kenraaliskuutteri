@@ -1,45 +1,31 @@
-# 👋 Hi, I'm Kenraali
+# Hi, I'm Kenraali
 
-I'm a developer from Finland with a passion for open-source software and low-level programming. Most of my work is written in **C** and **Python**, and I enjoy building small, practical projects while contributing to the open-source community. I am currently the Lead Website Developer for Genix Linux.
+Hobbyist systems developer from Finland. I build Linux distros, package managers, bootloaders and kernels, plus the tooling around them. Mostly C, NASM and Python, with some Rust and TypeScript. I'm also the Lead Website Developer for Genix Linux.
 
 ## Current Projects
 
-*  **ElectronPM** - A Universal Linux package manager
-*  **Lynceus** - A server deployable focused system resource manager with 2 versions, the app for overviewing resource usage and a daemon to send the date from the server to your app
-*  **Stainless-Installer** - Installer project
-*  **TUI Farm** - A TUI based farm game
-*  **Daedalus** - A Custom C memory allocator
+- **Lynceus** - Linux server monitoring platform: a C agent on the server, a FastAPI backend and a React/Tauri app for linux
+- **Secret project #1** - more info soon
 
 ## Languages & Tools
 
 <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white">
 <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white">
+<img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white">
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/6502_ASM-555555">
+<img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black">
+<img src="https://img.shields.io/badge/Tauri-FFC131?logo=tauri&logoColor=black">
+<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white">
+<img src="https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white">
 <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black">
+<img src="https://img.shields.io/badge/Gentoo-54487A?logo=gentoo&logoColor=white">
+<img src="https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white">
+<img src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white">
 <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white">
 <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white">
-
-## GitHub Stats
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-<img src="https://readme-stats-fork-mauve.vercel.app/api?username=Kenraaliskuutteri&theme=dark&show_icons=true&count_private=true">
-
-<br>
-
-<img src="https://github-readme-streak-stats-five-roan.vercel.app?user=Kenraaliskuutteri&theme=dark">
-
-</td>
-
-<td width="50%" align="center">
-
-<img src="https://readme-stats-fork-mauve.vercel.app/api/top-langs/?username=Kenraaliskuutteri&theme=dark&langs_count=6">
-
-</td>
-</tr>
-</table>
 
 ## Open Source
 
